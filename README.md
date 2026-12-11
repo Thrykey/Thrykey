@@ -3,7 +3,7 @@ Cybersecurity engineering student (5th semester) based in Kraków, Poland. Focus
 
 ### Highlights & Achievements
 * **CTF & Hands-on Security:** 
-  * 1st Place at **AGH CyberCampus CTF** (Beginner category).
+  * 1st Place at **AGH CyberCampus CTF** (Beginner category). Participation in HHCTF.
   * Hands-on practice on **Hack The Box** and **picoCTF**.
 * **Academic Research & Grants:** 
   * Conducting research on using AI for detecting social media disinformation (Rector's Grant Project).
