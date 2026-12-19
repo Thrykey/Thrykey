@@ -4,11 +4,11 @@ Cybersecurity engineering student (5th semester) based in Kraków, Poland. Focus
 ### Highlights & Achievements
 * **CTF & Hands-on Security:** 
   * 1st Place at **AGH CyberCampus CTF** (Beginner category). Participation in HHCTF.
-  * Hands-on practice on **Hack The Box** and **picoCTF**.
+  * Hands-on practice on **Hack The Box** and **CyLab Academy** (formerly PicoCTF).
 * **Academic Research & Grants:** 
   * Conducting research on using AI for detecting social media disinformation (Rector's Grant Project).
 * **Teaching & Community:** 
-  * Instructor for high school workshops on Web Security fundamentals (SQL Injection & XSS).
+  * Instructor and co-coordinator for high school workshops on Web Security fundamentals (SQL Injection & XSS).
   * 2-time IT Lead and co-organizer of **Małopolska Noc Naukowców**.
   * IT and Organizing Teams Member – **Studencki Festiwal Informatyczny (SFI 2027)**.
 * **Certifications & Training:** 
